@@ -43,7 +43,6 @@ External checks that request your endpoints from outside your own infrastructure
 
 - [Better Stack](https://betterstack.com/uptime) - Uptime monitoring bundled with log management and incident response, with on-call scheduling.
 - [BlueWave Uptime](https://github.com/bluewave-labs/bluewave-uptime) - Open-source, self-hosted monitoring tool built with React.js, Node.js, and MongoDB, designed to track server uptime, response times, and incidents in real-time with beautiful visualizations.
-- [Freshping](https://www.freshworks.com/website-monitoring) - Free for 50 monitors, checked every 1 minutes, supports websocket monitoring
 - [MCP Canary](https://mcpcanary.com) - Synthetic monitoring for remote MCP servers: calls a real tool on a schedule, asserts on the JSON result, flags tool contract changes, and alerts by email or webhook. Set up from a CLI.
 - [Monitive](http://monitive.com) - Free for 1 service, checked every 10 minutes with unlimited email & twitter alerts
 - [Oack](https://oack.io) - HTTP monitoring with TCP kernel telemetry, 6-phase latency breakdown, Server-Timing header capture, Cloudflare CDN enrichment, and built-in incident management with on-call scheduling.
@@ -131,7 +130,6 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [OutageDeck](https://outagedeck.com/?utm_source=github&utm_medium=awesome_list&utm_campaign=awesome_monitoring) - Normalized vendor-published status for cloud and SaaS providers, with a keyless REST API, MCP server, alerts, CLI, Home Assistant integration, and Prometheus/Grafana tooling.
 - [StatusGator](https://statusgator.com) - Cloud service monitoring, aggregating status pages of cloud services into a single dashboard.
 - [Voidly Check](https://github.com/voidly-ai/voidly-check-action) - GitHub Action that verifies your services aren't blocked in target countries (Iran, China, Russia, etc.) using real OONI measurements. Backed by `api.voidly.ai` (19.6M samples).
-- [ClaudeDown](https://claudedown.com) - Real-time Claude AI complaint tracker using Twitter/X sentiment data to detect outages before official status pages.
 - [Datvero Automation Status](https://datvero.com/automation-status/) - Zapier and Make official status feeds republished with observation timestamps, plus a log of recent incidents and a machine-readable data.json, updated about every 15 minutes.
 
 - [NextReset](https://nextreset.ai/) - AI-focused status resource with source-linked OpenAI and Anthropic incidents plus Codex reset history.
