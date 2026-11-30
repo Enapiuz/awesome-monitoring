@@ -93,6 +93,7 @@ External checks that request your endpoints from outside your own infrastructure
 - [RivalSweep](https://rivalsweep.com) - Monitors competitors' public pricing, changelog and product pages, diffs each change and keeps the before/after text as evidence.
 - [CheckoutAlarm](https://checkoutalarm.com/) - Page checks plus Stripe health for small web apps: emails you when Stripe webhook events go undelivered, an endpoint is disabled, or sales stall, using a read-only restricted key. Free for 1 site checked daily; Pro $19/mo for 3 sites checked hourly.
 - [moon](https://github.com/yasaricli/moon) - Self-hosted website and API uptime monitor with a live dashboard, per-check DNS/TCP/TLS/server timing, SSL expiry tracking and a public status page.
+- [monity.ai](https://monity.ai/product/uptime-monitoring/) - Uptime checks for websites, APIs, keywords, ports, DNS records and cron heartbeats, with SSL and domain expiry warnings and public status pages. A failure is confirmed before it alerts. Page change monitoring and no-code browser tests are in the same account. Free plan.
 
 ## Cron and Workflow Monitoring
 
