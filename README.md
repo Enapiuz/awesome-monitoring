@@ -104,6 +104,7 @@ External checks that request your endpoints from outside your own infrastructure
 - [ZoneBI](https://zonebi.com/en/?src=awesomemonitoring-en-01) - External monitoring for domain expiry, DNS, SSL certificates, uptime, SPF/DKIM/DMARC and Spamhaus blocklists, with status pages. Free for 3 domains.
 - [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website monitoring with uptime, TLS certificate and domain expiry checks, public status pages, and alerts.
 - [12happy](https://www.12hpy.com/?utm_source=awesome-monitoring&utm_medium=list&utm_campaign=listings-2026-11) - Free for 50 monitors, checked every 5 minutes. HTTP, keyword, ping and TCP checks, each failure confirmed from a second location before alerting, with status pages and alerts by email, Slack, Telegram and push (SMS and webhooks on paid plans).
+- [Supadomain](https://github.com/halitsever/supadomain) - Self-hosted domain expiry monitor that reads expiration dates over RDAP, checks them hourly and sends Slack alerts before a domain expires.
 
 ## Cron and Workflow Monitoring
 
