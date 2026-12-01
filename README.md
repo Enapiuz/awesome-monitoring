@@ -221,6 +221,7 @@ Databases
 - [prt](https://github.com/rekurt/prt) - Terminal network port inspector for macOS and Linux with process details, connection change tracking, and JSON/CSV export.
 - [VPS Provider Network Report](https://vpshostreview.com/vps-provider-network-report) - Weekly IPv6, DNSSEC, HTTP/3 and TLS readings for the websites of VPS hosting providers.
 - [DNS Notify](https://dnsnotify.com/) - Hosted DNS record and nameserver change monitoring, with SSL certificate and domain expiry alerts. Records before-and-after values without DNS-provider credentials; paid service with a seven-day trial.
+- [Whilo Trace](https://github.com/Whilo-Labs/whilo-trace) - Desktop network path monitor: per-hop packet loss and latency for several hosts at once, a timeline from 5 minutes to 24 hours, local history and a report for the ISP.
 
 ## Related
 
