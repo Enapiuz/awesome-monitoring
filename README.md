@@ -46,7 +46,6 @@ External checks that request your endpoints from outside your own infrastructure
 - [Beamfar](https://beamfar.com) - EU-hosted website uptime, SSL, DNS, SEO-risk and external security monitoring with two-region confirmation, multi-step HTTP checks, public status pages and a hosted MCP server. Permanent Free tier.
 - [Better Stack](https://betterstack.com/uptime) - Uptime monitoring bundled with log management and incident response, with on-call scheduling.
 - [Checkmate](https://github.com/bluewave-labs/checkmate) - Open-source, self-hosted uptime and infrastructure monitoring with status pages, incident tracking and alerting (formerly BlueWave Uptime).
-- [Freshping](https://www.freshworks.com/website-monitoring) - Free for 50 monitors, checked every 1 minutes, supports websocket monitoring
 - [MCP Canary](https://mcpcanary.com) - Synthetic monitoring for remote MCP servers: calls a real tool on a schedule, asserts on the JSON result, flags tool contract changes, and alerts by email or webhook. Set up from a CLI.
 - [Monitive](http://monitive.com) - Free for 1 service, checked every 10 minutes with unlimited email & twitter alerts
 - [Oack](https://oack.io) - HTTP monitoring with TCP kernel telemetry, 6-phase latency breakdown, Server-Timing header capture, Cloudflare CDN enrichment, and built-in incident management with on-call scheduling.
@@ -60,8 +59,6 @@ External checks that request your endpoints from outside your own infrastructure
 - [Uptime.com](https://uptime.com) - 30+ check types including transaction monitoring and private location probes, with SLA reporting.
 - [UptimeRobot](https://uptimerobot.com) - Free for 50 monitors, checked every 5 minutes
 - [UpTime.onl](https://uptime.onl) - Free for 10 URLs, checked every 5 minutes
-- [UpTime360](https://uptime360.net) - checked every 5 minutes. Monitor server, website, blacklist, custom services and publish status pages
-                                       Get notified instantly on popular notification channels like - Slack, Twitter, Email, SMS (Twillo) and Pushover
 - [Kapient](https://kapient.com) - Website monitoring for small businesses covering uptime, SSL, DNS, email deliverability, security, SEO, ADA compliance, and Google Business Profile, with AI-generated fix instructions tailored to your tech stack.
 - [elmah.io](https://elmah.io/features/uptime-monitoring/) - Uptime monitoring combined with application error logging
 - [StatusList.app](https://statuslist.app) - Uptime monitoring with debug details and hosted status page in one dashboard
@@ -86,7 +83,6 @@ External checks that request your endpoints from outside your own infrastructure
 - [Drumbeats](https://drumbeats.io) - Cron, heartbeat, and uptime monitoring with incident management and status pages. Free for up to 50 monitors, 200K Beats/mo, 1-minute checks, no credit card. One curl ping to instrument a job, no agent or SDK.
 - [TestCLIX](https://testclix.com) - No-code synthetic monitoring: record and replay browser scenarios, with uptime checks and Core Web Vitals tracking. Alerts via Slack, Telegram, and Jira. Free tier for 5 projects with daily monitoring.
 - [Checkmeup](https://checkmeup.net) - Cron, uptime, SSL, domain expiry, TCP port and DNS record monitoring with alerts via email, Telegram, Slack, webhooks and SMS, and client-facing status pages for freelancers and agencies. Free for 10 monitors, no card.
-- [Superhighway](https://superhighway.walls.sh) - Web API whose `/scrape` endpoint turns any URL into clean Markdown, useful for building your own content/page-change monitoring (e.g. competitor pricing, changelogs, pages without an RSS feed). See the [change-detection tutorial](https://superhighway.walls.sh/guides/web-change-detection-agent): scrape, SHA-256 hash comparison, LLM-summarize what changed, and schedule with cron or GitHub Actions. Free API key or pay-per-call.
 - [CronAlive](https://cronalive.com) - Heartbeat monitoring for cron jobs and scheduled tasks, plus HTTP uptime checks confirmed from a second region and TLS expiry warnings in the same dashboard. A Laravel package creates checks from the scheduler. Free for 10 checks, no credit card.
 - [Merlonix](https://merlonix.com) - Uptime, DNS, and SSL/TLS certificate-expiry monitoring with alerts, plus AI-agent-readiness and MCP-server health checks. Free tier and free public tools (SSL check, domain health, agent-readiness scan), no credit card.
 - [Watchgoose](https://watchgoose.com) - Heartbeat monitoring and status pages for cron jobs, backups, Kubernetes jobs and scheduled tasks. Jobs ping a URL or send an email when they run; alerts fire when a run is late or reports failure. Supports cron and systemd OnCalendar schedules. Free plan available. Open Source support program for qualifying OS projects.
@@ -152,7 +148,6 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Some Systems Operational](https://github.com/thumsl/somesystemsoperational) - Open source status page for the whole internet: aggregates the official status pages of 250+ services, with 90-day incident history and a keyless JSON API.
 - [StatusGator](https://statusgator.com) - Cloud service monitoring, aggregating status pages of cloud services into a single dashboard.
 - [Voidly Check](https://github.com/voidly-ai/voidly-check-action) - GitHub Action that verifies your services aren't blocked in target countries (Iran, China, Russia, etc.) using real OONI measurements. Backed by `api.voidly.ai` (19.6M samples).
-- [ClaudeDown](https://claudedown.com) - Real-time Claude AI complaint tracker using Twitter/X sentiment data to detect outages before official status pages.
 - [Datvero Automation Status](https://datvero.com/automation-status/) - Zapier and Make official status feeds republished with observation timestamps, plus a log of recent incidents and a machine-readable data.json, updated about every 15 minutes.
 
 - [NextReset](https://nextreset.ai/) - AI-focused status resource with source-linked OpenAI and Anthropic incidents plus Codex reset history.
@@ -192,7 +187,6 @@ Checks based on receipts sent by scheduled jobs and workflows
 
 - [Moira](https://github.com/moira-alert) - Most powerful alerting system, backed by Graphite.
 - [Alerta](https://github.com/guardian/alerta) - Distributed, scaleable and flexible monitoring system.
-- [Flapjack](http://flapjack.io/) - Monitoring notification routing & event processing system.
 - [Seyren](https://github.com/scobal/seyren) - An alerting dashboard for Graphite.
 - [Nightingale](https://github.com/ccfos/nightingale) - Self-hosted alerting engine for metrics, logs, and databases, including Prometheus, VictoriaMetrics, Elasticsearch, and ClickHouse.
 
