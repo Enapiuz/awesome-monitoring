@@ -21,6 +21,7 @@ Complex infrastructure software
 - [exit1.dev](https://exit1.dev) - Uptime monitoring for websites, APIs and servers over HTTP, TCP, UDP, WebSocket and ICMP, with SSL and domain expiry alerts and status pages. 50 monitors are free.
 - [Opservo](https://getopservo.com) - Linux server monitoring that explains each problem in plain English and proposes the fix. Free for 2 servers.
 - [Monitorable](https://monitorable.io/) - Hosted Linux server monitoring with an open-source OpenTelemetry agent. Host and Docker metrics, systemd services and SMART disk health, with built-in alerting. Free for up to 3 servers.
+- [Nizlo](https://nizlo.com) - Windows-first remote monitoring and management for MSPs and IT teams, with endpoint health, inventory, alerting, patching, scripting, and remote support.
 
 Dashboards
 
@@ -42,7 +43,7 @@ Uptime and Synthetic Monitoring
 External checks that request your endpoints from outside your own infrastructure
 
 - [Better Stack](https://betterstack.com/uptime) - Uptime monitoring bundled with log management and incident response, with on-call scheduling.
-- [BlueWave Uptime](https://github.com/bluewave-labs/bluewave-uptime) - Open-source, self-hosted monitoring tool built with React.js, Node.js, and MongoDB, designed to track server uptime, response times, and incidents in real-time with beautiful visualizations.
+- [Checkmate](https://github.com/bluewave-labs/checkmate) - Open-source, self-hosted uptime and infrastructure monitoring with status pages, incident tracking and alerting (formerly BlueWave Uptime).
 - [Freshping](https://www.freshworks.com/website-monitoring) - Free for 50 monitors, checked every 1 minutes, supports websocket monitoring
 - [MCP Canary](https://mcpcanary.com) - Synthetic monitoring for remote MCP servers: calls a real tool on a schedule, asserts on the JSON result, flags tool contract changes, and alerts by email or webhook. Set up from a CLI.
 - [Monitive](http://monitive.com) - Free for 1 service, checked every 10 minutes with unlimited email & twitter alerts
@@ -65,11 +66,13 @@ External checks that request your endpoints from outside your own infrastructure
 - [ePulz.io](https://epulz.io) - EU-hosted, GDPR-friendly uptime monitoring with public status pages, SSL and domain expiry, heartbeats, visual checks and alerts via email/Telegram/Slack/MS Teams. 14 languages.
 - [Sematext Synthetics](https://sematext.com/synthetic-monitoring) - Website uptime, API, and SSL certificate monitoring.  Includes status pages and scriptable multi-page user transaction monitoring, etc.
 - [Tianji](https://github.com/msgbyte/tianji) - All-in-One Insight Hub
+- [site-care-check](https://github.com/digital-ayns-de/site-care-check) - Free MIT bash script that generates a monthly website maintenance report (HTTP status, response time, SSL expiry) in Markdown or JSON.
 - [SSL Certificate Monitor](https://github.com/brancogao/ssl-certificate-monitor) - Open-source SSL/TLS certificate expiry monitoring tool with web UI and REST API. Checks certificate validity and days until expiration.
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - An easy-to-use self-hosted monitoring tool.
 - [Phare](https://phare.io/products/uptime) - Free 100k monitoring events per months, 30s intervals, unlimited users, incident management, and sleek status pages.
 - [Oh Dear](https://ohdear.app) - Monitoring for uptime, performance, SSL certificates, broken links, and DNS, with hosted status pages
 - [DevHelm](https://devhelm.io) - Developer-first uptime monitoring (HTTP, DNS, TCP, ICMP, heartbeat) with dependency intelligence for 80+ providers, hosted status pages, and config-as-code. Free tier: 50 monitors.
+- [Waitcher](https://waitcher.dev) - Website, API, certificate and heartbeat checks on a schedule, plus API and browser tests from your repository run as monitors with screenshots, traces and logs. Free plan available.
 - [Uptimeify.io](https://uptimeify.io) - Reliable and simple website and API monitoring with instant alerts and status pages.
 - [VisualSentinel](https://visualsentinel.com) - Website monitoring with uptime, visual change detection (screenshot diff of the live site), SSL, DNS, performance, and content checks. Paid plans from $15/month with a 7-day trial, checks from EU and US. Alerts via Slack, Discord, WhatsApp, Telegram, PagerDuty and webhooks.
 - [Crontiq](https://crontiq.io) - Free cron job monitoring with automatic JSON metric extraction and zero-config anomaly detection. 20 monitors free forever.
@@ -93,6 +96,8 @@ External checks that request your endpoints from outside your own infrastructure
 - [RivalSweep](https://rivalsweep.com) - Monitors competitors' public pricing, changelog and product pages, diffs each change and keeps the before/after text as evidence.
 - [CheckoutAlarm](https://checkoutalarm.com/) - Page checks plus Stripe health for small web apps: emails you when Stripe webhook events go undelivered, an endpoint is disabled, or sales stall, using a read-only restricted key. Free for 1 site checked daily; Pro $19/mo for 3 sites checked hourly.
 - [moon](https://github.com/yasaricli/moon) - Self-hosted website and API uptime monitor with a live dashboard, per-check DNS/TCP/TLS/server timing, SSL expiry tracking and a public status page.
+- [Seitendiff Watcher](https://github.com/peppe1337/seitendiff) - GitHub Actions template that watches a CSS-selected fragment of a public page and opens an issue in a repository you own when that fragment changes. Runs entirely on GitHub Actions; no server and no account elsewhere. MIT.
+- [AnalyticsProof](https://analyticsproof.com) - Synthetic monitoring for analytics tracking: replays recorded journeys (e.g. product, cart, checkout) and alerts when a step's dataLayer event or GA4 hit changes; also checks tracking before cookie consent. Free for 1 website checked every 2 weeks; daily checks and Slack alerts from €49/mo.
 
 ## Cron and Workflow Monitoring
 
@@ -124,6 +129,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [PageGuard](https://pageguard.org) - Free all-in-one website health scanner powered by Lighthouse. Monitors performance, SEO, accessibility, and best practices with AI-generated action plans and a free REST API.
 - [Shynet](https://github.com/milesmcc/shynet) - Modern, privacy-friendly, and cookie-free web analytics.
 - [Tianji](https://github.com/msgbyte/tianji) - All-in-One Insight Hub
+- [Betterloop](https://betterloopai.com) - One script tag that records rage clicks, dead clicks and JS errors and ranks what to fix first, plus a free speed, SEO and security check for any URL.
 
 ## API Status Aggregation
 
@@ -145,6 +151,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Apitally](https://apitally.io) - Analytics, request logging and monitoring for REST APIs with a focus on simplicity and data privacy.
 - [BurnRate](https://getburnrate.io) - AI coding cost analytics CLI that tracks usage and spend across Claude Code, Cursor, Copilot, Windsurf, Aider, Cline, and Codex. Includes optimization rules and rate limit monitoring.
 - [ReqKey](https://www.reqkey.com) - API key authentication, usage credits, rate limiting, and request analytics for REST APIs via a single verify call. SDKs for Python, Node.js, Go, Rust, PHP, .NET, and Java, with a free tier of 100,000 requests per month.
+- [UsageRail](https://usagerail.com/api-analytics) - API usage analytics per customer and endpoint, with request outcomes shown next to each customer's quota and billing. One middleware for Express, Fastify, Hono, Next.js, FastAPI and Django.
 
 ## Bug Tracking
 
@@ -152,6 +159,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Sentry](https://sentry.io) - Application monitoring, event logging and aggregation.
 - [Bugsnag](https://bugsnag.com) - Application monitoring, event logging and aggregation.
 - [Epure](https://github.com/epure-sh/epure) - Error tracking that keeps your Sentry SDK (change the DSN). Errors only, two containers with Postgres.
+- [LogBrew](https://logbrew.co) - Error tracking with the logs, traces and metrics around each error in one place. Accepts OpenTelemetry data and has an MCP server so coding agents can read issues. Generous free tier, no card needed.
 
 ## Anomalies
 
@@ -160,6 +168,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 ## Logging
 
 - [Brubeck](https://github.com/github/brubeck) - Statsd-compatible stats aggregator written in C
+- [Denpex](https://denpex.com) - GPU log diagnostics for training and inference failures across CUDA, PyTorch, NCCL, and vLLM workloads.
 - [Loggly](https://loggly.com) - Aggregate & analyze logs from any source
 - [Last9](https://last9.io/) - OpenTelemetry-native observability platform with log collection, search, and analysis.
 - [Logit.io](https://logit.io) - Centralise logs and metrics using the ELK Stack, Grafana & Open Distro.
@@ -171,6 +180,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Alerta](https://github.com/guardian/alerta) - Distributed, scaleable and flexible monitoring system.
 - [Flapjack](http://flapjack.io/) - Monitoring notification routing & event processing system.
 - [Seyren](https://github.com/scobal/seyren) - An alerting dashboard for Graphite.
+- [Nightingale](https://github.com/ccfos/nightingale) - Self-hosted alerting engine for metrics, logs, and databases, including Prometheus, VictoriaMetrics, Elasticsearch, and ClickHouse.
 
 ## Database
 
@@ -187,6 +197,7 @@ Databases
 - [Levitate](https://last9.io/levitate-tsdb) - A Managed Time Series Metrics and Events Warehouse built to handle High Cardinality data.
  
 ## Network
+- [Kilobat CLI](https://github.com/seifip/kilobat-cli) - GPL-3.0-only macOS CLI and terminal monitor for network activity and diagnostics.
 - [Nexus Shell](https://nexusshell.app/?utm_source=github&utm_medium=awesome_list&utm_campaign=awesome_monitoring) - Native macOS SSH workspace with server metrics, ping, UDP loss and jitter, TCP bandwidth, and route diagnostics.
 
 - [Cacti](http://www.cacti.net) - Web-based network monitoring and graphing tool.
@@ -198,6 +209,7 @@ Databases
 - [Fluere](https://github.com/SkuldNorniern/fluere) - Versatile network interface monitoring and analysis tool, capable of capturing network packets in pcap format, NetFlow data. supports lua based plugins
 - [Flowtriq](https://github.com/Flowtriq/flowtriq-pfsense-opnsense) - DDoS detection for firewalls and routers (pfSense, OPNsense, VyOS) via NetFlow/sFlow export. Detects volumetric floods, SYN floods, amplification attacks, and provides real-time alerting with automated mitigation.
 - [prt](https://github.com/rekurt/prt) - Terminal network port inspector for macOS and Linux with process details, connection change tracking, and JSON/CSV export.
+- [VPS Provider Network Report](https://vpshostreview.com/vps-provider-network-report) - Weekly IPv6, DNSSEC, HTTP/3 and TLS readings for the websites of VPS hosting providers.
 
 ## Related
 
