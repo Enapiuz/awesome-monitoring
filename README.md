@@ -101,6 +101,7 @@ External checks that request your endpoints from outside your own infrastructure
 - [Upcheck](https://upcheck.so) - Website monitoring that checks uptime over HTTPS every 5 minutes (an outage is confirmed by a second probe before alerting), SSL certificates twice a day, DNS record changes every 6 hours and domain expiry daily over RDAP, with optional keyword, page change and TCP port checks. Alerts by email, Slack, Discord, Microsoft Teams or webhook; REST API and a hosted MCP server. $10/month plus $1 per site.
 - [Connecty](https://connecty.nl/en) - Ask your AI how your websites are doing: daily checks for up to 5 sites, plus a free status page.
 - [ZoneBI](https://zonebi.com/en/?src=awesomemonitoring-en-01) - External monitoring for domain expiry, DNS, SSL certificates, uptime, SPF/DKIM/DMARC and Spamhaus blocklists, with status pages. Free for 3 domains.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website monitoring with uptime, TLS certificate and domain expiry checks, public status pages, and alerts.
 
 ## Cron and Workflow Monitoring
 
