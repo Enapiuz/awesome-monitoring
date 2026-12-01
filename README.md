@@ -169,6 +169,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Epure](https://github.com/epure-sh/epure) - Error tracking that keeps your Sentry SDK (change the DSN). Errors only, two containers with Postgres.
 - [LogBrew](https://logbrew.co) - Error tracking with the logs, traces and metrics around each error in one place. Accepts OpenTelemetry data and has an MCP server so coding agents can read issues. Generous free tier, no card needed.
 - [Runheed](https://runheed.com/?ref=awesome-monitoring) - Error tracking with an MCP server so coding agents can read stack traces, fix the code and resolve errors. Paid, Node and Python SDKs.
+- [KittyTrace](https://kittytrace.com/) - Self-hosted error tracking compatible with the Sentry SDK, running on Cloudflare Workers and D1 or with Docker, plus a CLI for coding agents.
 
 ## Anomalies
 
