@@ -138,6 +138,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Datvero Automation Status](https://datvero.com/automation-status/) - Zapier and Make official status feeds republished with observation timestamps, plus a log of recent incidents and a machine-readable data.json, updated about every 15 minutes.
 
 - [NextReset](https://nextreset.ai/) - AI-focused status resource with source-linked OpenAI and Anthropic incidents plus Codex reset history.
+- [AI Status](https://ai-status.app/en) - Status of 9 LLM APIs (OpenAI, Anthropic, Gemini, DeepSeek, Mistral and more): a keyless endpoint ping every minute shown next to each official status page, 90-day uptime history and outage push alerts. Free, no sign-up.
 
 
 ## API Analytics
