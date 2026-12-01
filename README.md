@@ -98,6 +98,7 @@ External checks that request your endpoints from outside your own infrastructure
 - [moon](https://github.com/yasaricli/moon) - Self-hosted website and API uptime monitor with a live dashboard, per-check DNS/TCP/TLS/server timing, SSL expiry tracking and a public status page.
 - [Seitendiff Watcher](https://github.com/peppe1337/seitendiff) - GitHub Actions template that watches a CSS-selected fragment of a public page and opens an issue in a repository you own when that fragment changes. Runs entirely on GitHub Actions; no server and no account elsewhere. MIT.
 - [AnalyticsProof](https://analyticsproof.com) - Synthetic monitoring for analytics tracking: replays recorded journeys (e.g. product, cart, checkout) and alerts when a step's dataLayer event or GA4 hit changes; also checks tracking before cookie consent. Free for 1 website checked every 2 weeks; daily checks and Slack alerts from €49/mo.
+- [Upcheck](https://upcheck.so) - Website monitoring that checks uptime over HTTPS every 5 minutes (an outage is confirmed by a second probe before alerting), SSL certificates twice a day, DNS record changes every 6 hours and domain expiry daily over RDAP, with optional keyword, page change and TCP port checks. Alerts by email, Slack, Discord, Microsoft Teams or webhook; REST API and a hosted MCP server. $10/month plus $1 per site.
 
 ## Cron and Workflow Monitoring
 
