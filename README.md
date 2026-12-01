@@ -43,6 +43,7 @@ Uptime and Synthetic Monitoring
 
 External checks that request your endpoints from outside your own infrastructure
 
+- [Beamfar](https://beamfar.com) - EU-hosted website uptime, SSL, DNS, SEO-risk and external security monitoring with two-region confirmation, multi-step HTTP checks, public status pages and a hosted MCP server. Permanent Free tier.
 - [Better Stack](https://betterstack.com/uptime) - Uptime monitoring bundled with log management and incident response, with on-call scheduling.
 - [Checkmate](https://github.com/bluewave-labs/checkmate) - Open-source, self-hosted uptime and infrastructure monitoring with status pages, incident tracking and alerting (formerly BlueWave Uptime).
 - [Freshping](https://www.freshworks.com/website-monitoring) - Free for 50 monitors, checked every 1 minutes, supports websocket monitoring
