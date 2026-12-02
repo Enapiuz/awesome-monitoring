@@ -190,6 +190,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Alerta](https://github.com/guardian/alerta) - Distributed, scaleable and flexible monitoring system.
 - [Seyren](https://github.com/scobal/seyren) - An alerting dashboard for Graphite.
 - [Nightingale](https://github.com/ccfos/nightingale) - Self-hosted alerting engine for metrics, logs, and databases, including Prometheus, VictoriaMetrics, Elasticsearch, and ClickHouse.
+- [alert-archaeology](https://github.com/OpenGateAdmin/alert-archaeology) - Offline CLI that inventories alert rules from Prometheus, Grafana, Datadog and CSV exports before a monitoring migration and flags renamed metrics, unit changes and unowned alerts.
 
 ## Database
 
