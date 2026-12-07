@@ -103,6 +103,7 @@ External checks that request your endpoints from outside your own infrastructure
 - [12happy](https://www.12hpy.com/?utm_source=awesome-monitoring&utm_medium=list&utm_campaign=listings-2026-11) - Free for 50 monitors, checked every 5 minutes. HTTP, keyword, ping and TCP checks, each failure confirmed from a second location before alerting, with status pages and alerts by email, Slack, Telegram and push (SMS and webhooks on paid plans).
 - [Supadomain](https://github.com/halitsever/supadomain) - Self-hosted domain expiry monitor that reads expiration dates over RDAP, checks them hourly and sends Slack alerts before a domain expires.
 - [monity.ai](https://monity.ai/product/uptime-monitoring/) - Uptime checks for websites, APIs, keywords, ports, DNS records and cron heartbeats, with SSL and domain expiry warnings and public status pages. A failure is confirmed before it alerts. Page change monitoring and no-code browser tests are in the same account. Free plan.
+- [Domain Health Audit](https://howthtechnologyfactory.pro/products/domain-health-audit.html?utm_source=awesome-monitoring&utm_medium=referral&utm_campaign=domain-portfolio-audit&htf_campaign=HTF-20261206-DOMAIN-MSP-001&htf_post=awesome-monitoring-domain-audit-01#portfolio-budget) - On-demand DNS, TLS, and email authentication checks with exportable reports for client-domain handoffs. Apify charges by use.
 
 ## Cron and Workflow Monitoring
 
