@@ -221,6 +221,7 @@ Databases
 - [VPS Provider Network Report](https://vpshostreview.com/vps-provider-network-report) - Weekly IPv6, DNSSEC, HTTP/3 and TLS readings for the websites of VPS hosting providers.
 - [DNS Notify](https://dnsnotify.com/) - Hosted DNS record and nameserver change monitoring, with SSL certificate and domain expiry alerts. Records before-and-after values without DNS-provider credentials; paid service with a seven-day trial.
 - [Whilo Trace](https://github.com/Whilo-Labs/whilo-trace) - Desktop network path monitor: per-hop packet loss and latency for several hosts at once, a timeline from 5 minutes to 24 hours, local history and a report for the ISP.
+- [NetCockpit](https://github.com/B2ZO0/netcockpit) - Self-hosted network monitoring for IT teams: one command installs Prometheus, Grafana, Loki and Zabbix, then shows a live network map, servers, VMware and Proxmox, alerts and a TV wall screen.
 
 ## Related
 
