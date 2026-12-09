@@ -152,6 +152,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Datvero Automation Status](https://datvero.com/automation-status/) - Zapier and Make official status feeds republished with observation timestamps, plus a log of recent incidents and a machine-readable data.json, updated about every 15 minutes.
 
 - [NextReset](https://nextreset.ai/) - AI-focused status resource with source-linked OpenAI and Anthropic incidents plus Codex reset history.
+- [12happy November 2026 outage report](https://www.12hpy.com/blog/outages-november-2026) - 118 incidents published on the Statuspage status pages of 23 developer services (GitHub, Claude, Supabase, Sentry and others) in November 2026, by service, impact, weekday and hour, with median durations and a free CSV of every incident.
 
 
 ## API Analytics
