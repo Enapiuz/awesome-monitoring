@@ -103,6 +103,7 @@ External checks that request your endpoints from outside your own infrastructure
 - [12happy](https://www.12hpy.com/?utm_source=awesome-monitoring&utm_medium=list&utm_campaign=listings-2026-11) - Free for 50 monitors, checked every 5 minutes. HTTP, keyword, ping and TCP checks, each failure confirmed from a second location before alerting, with status pages and alerts by email, Slack, Telegram and push (SMS and webhooks on paid plans).
 - [Supadomain](https://github.com/halitsever/supadomain) - Self-hosted domain expiry monitor that reads expiration dates over RDAP, checks them hourly and sends Slack alerts before a domain expires.
 - [monity.ai](https://monity.ai/product/uptime-monitoring/) - Uptime checks for websites, APIs, keywords, ports, DNS records and cron heartbeats, with SSL and domain expiry warnings and public status pages. A failure is confirmed before it alerts. Page change monitoring and no-code browser tests are in the same account. Free plan.
+- [OLEG x402 Tools](https://x402.fored.id) - Pay-per-call ($0.02-$0.10 Base USDC, no API key) external verification API & remote MCP server (`/mcp`) for DNS/TLS & certificate audits (`/api/dns-tls-audit`), x402 endpoint probing (`/api/x402-probe`), webhook security checks, sitemap/robots crawls, and GitHub release monitoring.
 
 ## Cron and Workflow Monitoring
 
