@@ -226,6 +226,7 @@ Databases
 
 - [Awesome Performance Engineering](https://github.com/be-next/awesome-performance-engineering) - Observability and performance testing tools for performance engineering.
 - [UptimeCompare](https://uptimecompare.com) - Price comparison of 26 uptime monitoring tools: entry price, monitors included, cost per monitor and check interval, quoted from each vendor's page.
+- [ZeroLog Monitoring Converter](https://github.com/ZerologCH/monitoring-converter) - Offline MIT Rust/WebAssembly tool and CLI for converting monitoring and alerting configs across 11 platforms with alert-loss diagnostics.
 
 # License
 
