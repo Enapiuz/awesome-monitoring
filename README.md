@@ -47,6 +47,7 @@ External checks that request your endpoints from outside your own infrastructure
 - [Better Stack](https://betterstack.com/uptime) - Uptime monitoring bundled with log management and incident response, with on-call scheduling.
 - [Checkmate](https://github.com/bluewave-labs/checkmate) - Open-source, self-hosted uptime and infrastructure monitoring with status pages, incident tracking and alerting (formerly BlueWave Uptime).
 - [MCP Canary](https://mcpcanary.com) - Synthetic monitoring for remote MCP servers: calls a real tool on a schedule, asserts on the JSON result, flags tool contract changes, and alerts by email or webhook. Set up from a CLI.
+- [Middle Monitor](https://github.com/middle-monitor/middle-monitor) - HTTP, TCP, DNS and heartbeat checks with alerts and public status pages, plus host metrics and OpenTelemetry traces in the same tool. Free plan; self-hostable, source-available (FSL-1.1).
 - [Monitive](http://monitive.com) - Free for 1 service, checked every 10 minutes with unlimited email & twitter alerts
 - [Oack](https://oack.io) - HTTP monitoring with TCP kernel telemetry, 6-phase latency breakdown, Server-Timing header capture, Cloudflare CDN enrichment, and built-in incident management with on-call scheduling.
 - [Checkly](https://www.checklyhq.com/) - Code-first synthetic monitoring for modern DevOps. Monitor your APIs and apps at a fraction of the price of legacy providers. Powered by a Monitoring as Code workflow and Playwright.
