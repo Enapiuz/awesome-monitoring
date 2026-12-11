@@ -22,6 +22,7 @@ Complex infrastructure software
 - [Opservo](https://getopservo.com) - Linux server monitoring that explains each problem in plain English and proposes the fix. Free for 2 servers.
 - [Monitorable](https://monitorable.io/) - Hosted Linux server monitoring with an open-source OpenTelemetry agent. Host and Docker metrics, systemd services and SMART disk health, with built-in alerting. Free for up to 3 servers.
 - [Nizlo](https://nizlo.com) - Windows-first remote monitoring and management for MSPs and IT teams, with endpoint health, inventory, alerting, patching, scripting, and remote support.
+- [Zabbix MCP Server](https://github.com/initMAX/zabbix-mcp-server) - Self-hosted MCP server that gives AI assistants the Zabbix API: hosts, triggers, current and past problems, metric graphs and capacity forecasts. Open source (AGPL-3.0), read-only by default.
 
 Dashboards
 
