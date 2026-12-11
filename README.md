@@ -70,6 +70,7 @@ External checks that request your endpoints from outside your own infrastructure
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - An easy-to-use self-hosted monitoring tool.
 - [Phare](https://phare.io/products/uptime) - Free 100k monitoring events per months, 30s intervals, unlimited users, incident management, and sleek status pages.
 - [Oh Dear](https://ohdear.app) - Monitoring for uptime, performance, SSL certificates, broken links, and DNS, with hosted status pages
+- [Sitewalk](https://sitewalkseo.com/) - Technical SEO monitoring that crawls your site on a schedule and emails you when a new serious problem appears. Free monthly check of one home page.
 - [DevHelm](https://devhelm.io) - Developer-first uptime monitoring (HTTP, DNS, TCP, ICMP, heartbeat) with dependency intelligence for 80+ providers, hosted status pages, and config-as-code. Free tier: 50 monitors.
 - [Waitcher](https://waitcher.dev) - Website, API, certificate and heartbeat checks on a schedule, plus API and browser tests from your repository run as monitors with screenshots, traces and logs. Free plan available.
 - [Uptimeify.io](https://uptimeify.io) - Reliable and simple website and API monitoring with instant alerts and status pages.
