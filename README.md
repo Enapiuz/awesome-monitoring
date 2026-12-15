@@ -110,6 +110,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 
 - [Keptick](https://keptick.aifirm.app/?utm_source=github&utm_medium=directory&utm_campaign=e08_awesome_monitoring) - Detects missing runs, reported failures, and output counts below a configured minimum. One free monitor with up to 500 outcome receipts per day; optional email alerts.
 - [SilenceWatch](https://silencewatch.com) - Heartbeat monitoring for cron jobs and scheduled tasks, alerts when a job stops running ([source](https://github.com/liliang-dev/SilenceWatch)).
+- [Moni Watch Cloud](https://monitor.monis.dpdns.org) - Edge HTTP uptime & security-header monitoring, Cron Dead Man's Switch heartbeats, 24h webhook catcher, JSON mock APIs, DNS/DMARC audit, hosted public status pages, CLI (`npx -y moni-watch-cli`), GitHub Action, and 8-tool Streamable HTTP MCP server.
 - [cronpulse-lite](https://github.com/alessio1999xx-debug/cronpulse-lite) - Open-source single-file Python wrapper for cron jobs: records exit code, duration and output, kills hung jobs after a timeout, and alerts Slack, Discord or any webhook on failure. No dependencies.
 - [Pingtastic](https://www.pingtastic.net) - Heartbeat monitoring for cron jobs and scheduled tasks plus active HTTP uptime checks, with Slack, Discord and webhook alerts and white-label client portals. From $5/mo.
 
