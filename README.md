@@ -112,6 +112,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [SilenceWatch](https://silencewatch.com) - Heartbeat monitoring for cron jobs and scheduled tasks, alerts when a job stops running ([source](https://github.com/liliang-dev/SilenceWatch)).
 - [cronpulse-lite](https://github.com/alessio1999xx-debug/cronpulse-lite) - Open-source single-file Python wrapper for cron jobs: records exit code, duration and output, kills hung jobs after a timeout, and alerts Slack, Discord or any webhook on failure. No dependencies.
 - [Pingtastic](https://www.pingtastic.net) - Heartbeat monitoring for cron jobs and scheduled tasks plus active HTTP uptime checks, with Slack, Discord and webhook alerts and white-label client portals. From $5/mo.
+- [RunWisp](https://runwisp.com) - Open-source cron and process supervisor in one binary. Records the exit code, duration and output of every run, with a web UI, a TUI and failure alerts by email, Telegram or webhook ([source](https://github.com/runwisp/runwisp)).
 
 ## APM
 *Application Performance monitoring*
