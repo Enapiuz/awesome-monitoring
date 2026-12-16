@@ -138,6 +138,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Shynet](https://github.com/milesmcc/shynet) - Modern, privacy-friendly, and cookie-free web analytics.
 - [Tianji](https://github.com/msgbyte/tianji) - All-in-One Insight Hub
 - [Betterloop](https://betterloopai.com) - One script tag that records rage clicks, dead clicks and JS errors and ranks what to fix first, plus a free speed, SEO and security check for any URL.
+- [A7s Analytics (A7s.ai)](https://a7s.ai/) - Cookie-free web and AI traffic analytics (`<2 KB` script) with AI crawler/referral tracking, a read-only HTTP API, and a hosted MCP server. Free tier: 5 sites, 100k human PV/month (AI crawlers not billed); payment revenue attribution on paid plans.
 
 ## API Status Aggregation
 
