@@ -225,6 +225,7 @@ Databases
 ## Related
 
 - [Awesome Performance Engineering](https://github.com/be-next/awesome-performance-engineering) - Observability and performance testing tools for performance engineering.
+- [Awesome Privacy Analytics](https://github.com/open-lists/awesome-privacy-analytics) - Web and product analytics that work without cookies or run on your own server.
 - [UptimeCompare](https://uptimecompare.com) - Price comparison of 26 uptime monitoring tools: entry price, monitors included, cost per monitor and check interval, quoted from each vendor's page.
 
 # License
