@@ -204,6 +204,7 @@ Databases
 - [Prometheus](https://prometheus.io) - Time series database for real-time monitoring and alerting
 - [InfluxDB](https://github.com/influxdata/influxdb) - Time-series database built from the ground up to handle high write and query loads
 - [Levitate](https://last9.io/levitate-tsdb) - A Managed Time Series Metrics and Events Warehouse built to handle High Cardinality data.
+- [Anzaran](https://anzaran.com/) - Time-series database written in Zig that answers PromQL and ingests Prometheus remote write and OpenTelemetry (OTLP). Free on a single node.
  
 ## Network
 - [Kilobat CLI](https://github.com/seifip/kilobat-cli) - GPL-3.0-only macOS CLI and terminal monitor for network activity and diagnostics.
