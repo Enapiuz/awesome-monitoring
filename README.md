@@ -190,6 +190,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Alerta](https://github.com/guardian/alerta) - Distributed, scaleable and flexible monitoring system.
 - [Seyren](https://github.com/scobal/seyren) - An alerting dashboard for Graphite.
 - [Nightingale](https://github.com/ccfos/nightingale) - Self-hosted alerting engine for metrics, logs, and databases, including Prometheus, VictoriaMetrics, Elasticsearch, and ClickHouse.
+- [Mario Radar](https://github.com/SimplibotAI/mario-plugin) - Alerts on breaches and serious flaws in the third-party services and packages a project depends on, with an open-source plugin for coding agents.
 
 ## Database
 
