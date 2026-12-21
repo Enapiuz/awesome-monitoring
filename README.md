@@ -148,6 +148,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [OutageDeck](https://outagedeck.com/?utm_source=github&utm_medium=awesome_list&utm_campaign=awesome_monitoring) - Normalized vendor-published status for cloud and SaaS providers, with a keyless REST API, MCP server, alerts, CLI, Home Assistant integration, and Prometheus/Grafana tooling.
 - [Some Systems Operational](https://github.com/thumsl/somesystemsoperational) - Open source status page for the whole internet: aggregates the official status pages of 250+ services, with 90-day incident history and a keyless JSON API.
 - [StatusGator](https://statusgator.com) - Cloud service monitoring, aggregating status pages of cloud services into a single dashboard.
+- [WhatsDownNow](https://whatsdownnow.com) - Live outage status for 291 apps, AI APIs, cloud services, banks, ISPs and games, combining official status feeds with independent HTTP checks, with a keyless JSON API, embeddable SVG status badges, signed webhooks and a remote MCP server.
 - [Voidly Check](https://github.com/voidly-ai/voidly-check-action) - GitHub Action that verifies your services aren't blocked in target countries (Iran, China, Russia, etc.) using real OONI measurements. Backed by `api.voidly.ai` (19.6M samples).
 - [Datvero Automation Status](https://datvero.com/automation-status/) - Zapier and Make official status feeds republished with observation timestamps, plus a log of recent incidents and a machine-readable data.json, updated about every 15 minutes.
 
