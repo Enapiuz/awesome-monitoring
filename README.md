@@ -112,7 +112,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [SilenceWatch](https://silencewatch.com) - Heartbeat monitoring for cron jobs and scheduled tasks, alerts when a job stops running ([source](https://github.com/liliang-dev/SilenceWatch)).
 - [cronpulse-lite](https://github.com/alessio1999xx-debug/cronpulse-lite) - Open-source single-file Python wrapper for cron jobs: records exit code, duration and output, kills hung jobs after a timeout, and alerts Slack, Discord or any webhook on failure. No dependencies.
 - [Pingtastic](https://www.pingtastic.net) - Heartbeat monitoring for cron jobs and scheduled tasks plus active HTTP uptime checks, with Slack, Discord and webhook alerts and white-label client portals. From $5/mo.
-- [n8n-watchdog](https://github.com/Art-52Hz/n8n-watchdog) - Free, open-source n8n workflows that alert you when other n8n workflows fail or stop running: an error alert, a heartbeat check for scheduled workflows that went silent, and a daily run report.
+- [n8n-watchdog](https://github.com/Art-52Hz/n8n-watchdog) - Free n8n workflows that alert you when other n8n workflows fail or stop running: an error alert, a heartbeat check for scheduled workflows that went silent, and a daily run report.
 
 ## APM
 *Application Performance monitoring*
