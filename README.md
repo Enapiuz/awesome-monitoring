@@ -190,6 +190,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Alerta](https://github.com/guardian/alerta) - Distributed, scaleable and flexible monitoring system.
 - [Seyren](https://github.com/scobal/seyren) - An alerting dashboard for Graphite.
 - [Nightingale](https://github.com/ccfos/nightingale) - Self-hosted alerting engine for metrics, logs, and databases, including Prometheus, VictoriaMetrics, Elasticsearch, and ClickHouse.
+- [ArabyBot alerts](https://arabybot.com/integrations/prometheus?lang=en) - Sends alerts from Prometheus Alertmanager, Grafana, Zabbix and Checkmk to WhatsApp from a company's own number, over the official Business API, and says when the problem is over. The [receiver](https://github.com/arabybot/arabybot-go#alerts-on-whatsapp) and the packages for [Zabbix](https://github.com/arabybot/zabbix-whatsapp) and [Checkmk](https://github.com/arabybot/checkmk-whatsapp) are open source; sending needs a paid ArabyBot account.
 
 ## Database
 
