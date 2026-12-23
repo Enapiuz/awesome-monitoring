@@ -22,6 +22,7 @@ Complex infrastructure software
 - [Opservo](https://getopservo.com) - Linux server monitoring that explains each problem in plain English and proposes the fix. Free for 2 servers.
 - [Monitorable](https://monitorable.io/) - Hosted Linux server monitoring with an open-source OpenTelemetry agent. Host and Docker metrics, systemd services and SMART disk health, with built-in alerting. Free for up to 3 servers.
 - [Nizlo](https://nizlo.com) - Windows-first remote monitoring and management for MSPs and IT teams, with endpoint health, inventory, alerting, patching, scripting, and remote support.
+- [check_cpanel](https://github.com/arabyhost/check_cpanel) - Watches a cPanel hosting account through its API, with nothing to install on the server: disk space, number of files, bandwidth, full mailboxes and SSL certificates. For Checkmk, Icinga, Nagios and Naemon, with a [Prometheus exporter](https://github.com/arabyhost/cpanel_exporter) and a [Zabbix template](https://github.com/arabyhost/zabbix-cpanel). Open source, by [ArabyHost](https://arabyhost.com/en/guides/monitor-cpanel-account/).
 
 Dashboards
 
