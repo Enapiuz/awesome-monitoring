@@ -128,6 +128,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Muscula](https://muscula.com/) - Lightweight application monitoring platform for developers with AI-native error reporting and debugging.
 - [groundcover](https://www.groundcover.com/) - eBPF-based observability platform for Kubernetes with logs, metrics, traces, and APM; deployed inside the user's own cloud (BYOC).
 - [CoreDash](https://coredash.app) - Real user monitoring for Core Web Vitals (LCP, INP, CLS, TTFB, FCP) with element level attribution, request waterfalls, LoAF data, and a built in MCP server so AI agents can query live performance data. EU hosted, GDPR compliant.
+- [obstack](https://obstack.dev) - Open-source, OpenTelemetry-based APM for AI apps: requests, agent steps, LLM calls, logs and pods in one trace.
 
 ## Web Analytics
 
