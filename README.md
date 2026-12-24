@@ -128,7 +128,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Muscula](https://muscula.com/) - Lightweight application monitoring platform for developers with AI-native error reporting and debugging.
 - [groundcover](https://www.groundcover.com/) - eBPF-based observability platform for Kubernetes with logs, metrics, traces, and APM; deployed inside the user's own cloud (BYOC).
 - [CoreDash](https://coredash.app) - Real user monitoring for Core Web Vitals (LCP, INP, CLS, TTFB, FCP) with element level attribution, request waterfalls, LoAF data, and a built in MCP server so AI agents can query live performance data. EU hosted, GDPR compliant.
-- [Loglane](https://loglane.dev) - Self-hosted, OpenTelemetry-native observability platform for logs, traces and metrics, running on your own Cloudflare account, with alerts, error tracking and an MCP server. Source-available, free for noncommercial use.
+- [Loglane](https://loglane.dev) - Open-source, self-hosted, OpenTelemetry-native observability platform for logs, traces and metrics, running on your own Cloudflare account, with alerts, error tracking and an MCP server.
 
 ## Web Analytics
 
