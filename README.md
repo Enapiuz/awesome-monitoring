@@ -183,6 +183,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Last9](https://last9.io/) - OpenTelemetry-native observability platform with log collection, search, and analysis.
 - [Logit.io](https://logit.io) - Centralise logs and metrics using the ELK Stack, Grafana & Open Distro.
 - [Sematext Logs](https://sematext.com/logsene) - Log monitoring with log auto-discovery and alerting; comes with out of the box dashboards, pipelines for transforming, masking, dropping, sampling log events and more.  Basic plan is free.
+- [incident-postmortem-mcp](https://github.com/R7lab/incident-postmortem-mcp) - Zero-dependency offline Python MCP server for log forensics (Nginx/Caddy, JSONL, syslog/Kubernetes), rolling z-score error spike detection, SLO burn-rate math, and blameless postmortems.
 
 ## Alerting
 
