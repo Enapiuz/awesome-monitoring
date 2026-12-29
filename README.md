@@ -197,6 +197,7 @@ Tools for databases
 
 - [Anemometer](https://github.com/box/Anemometer) - MySQL Slow Query Monitor
 - [QuerySharp](https://querysharp.com) - AI-Powered PostgreSQL performance monitoring. Slow query analysis, index recommendations, query rewriting.
+- [Red9 SQL Server Health Check](https://red9.com/sql-server-health-check/) - Free, read-only SQL Server health check for Windows. Runs 145 checks on performance, security, backups, reliability and cost, and ranks the findings. Requires a free account.
 
 Databases
 
