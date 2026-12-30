@@ -56,6 +56,7 @@ External checks that request your endpoints from outside your own infrastructure
 - [Safeship](https://safeship.app) - Endpoint monitoring that validates the JSON body against a schema rather than only the status code, billed per check performed. Configurable from an AI editor over MCP.
 - [Status Harbor](https://www.statusharbor.io) - Uptime checks (HTTP, TCP, UDP, SSL, DNS) plus host and Kubernetes cluster metrics from a single agent; monitors services behind the firewall over outbound HTTPS with no VPN or inbound ports. Free tier.
 - [StatusCake](https://www.statuscake.com) - Uptime, page speed, server and SSL monitoring with Lighthouse data on standard plans.
+- [Uppinger](https://uppinger.com/) - Monitors website uptime, page keywords, TLS certificate expiry and open ports.
 - [Uptime.com](https://uptime.com) - 30+ check types including transaction monitoring and private location probes, with SLA reporting.
 - [UptimeRobot](https://uptimerobot.com) - Free for 50 monitors, checked every 5 minutes
 - [UpTime.onl](https://uptime.onl) - Free for 10 URLs, checked every 5 minutes
