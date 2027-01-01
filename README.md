@@ -138,6 +138,7 @@ Checks based on receipts sent by scheduled jobs and workflows
 - [Shynet](https://github.com/milesmcc/shynet) - Modern, privacy-friendly, and cookie-free web analytics.
 - [Tianji](https://github.com/msgbyte/tianji) - All-in-One Insight Hub
 - [Betterloop](https://betterloopai.com) - One script tag that records rage clicks, dead clicks and JS errors and ranks what to fix first, plus a free speed, SEO and security check for any URL.
+- [Sumlator](https://sumlator.com) - Free zero-login website analyzer and security/tech-stack intelligence platform covering 6.6M+ crawled sites (HTTP security headers, TLS/SSL, DNS/SPF/DMARC, tech stacks, and 126.1M backlinks) with a public JSON API, MIT CLI, and 20-tool MCP server.
 
 ## API Status Aggregation
 
